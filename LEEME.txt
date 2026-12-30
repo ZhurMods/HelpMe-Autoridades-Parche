@@ -1,0 +1,60 @@
+================================================================================
+  HelpMe + Autoridades  (PARCHE para Help Me! 1.1.0 -> 1.2.1)  v1.0
+================================================================================
+
+CRÉDITOS
+- Mod original "Help Me! - Call 911 from the phone": keiranross
+    https://gta6-mods.fr/es/help-me-call-911-from-the-phone/
+- Parche (nuevas autoridades y arreglos): rakkotechdev
+- Todo el mérito del mod es de keiranross. Este paquete NO trae archivos suyos:
+  solo cambia, en tu PC, el helpme.luau que descargues de su página.
+  Las voces, sonidos e icono siguen siendo los de su mod.
+
+QUÉ AGREGA
+Seis contactos nuevos en la app Contactos del teléfono:
+- "SWAT 911": la unidad táctica de la zona en la furgoneta antidisturbios.
+- "Militares 911": soldados de la Marina en un Patriot militar.
+- "Helicoptero 911": un Maverick de la policía que te sigue desde el aire con
+  su reflector.
+- "Guardia Costera 911": la Guardia Costera en su camioneta.
+- "Cazas 911": dos cazas P-996 LAZER que sobrevuelan la zona.
+- "Tanque 911": un tanque Rhino.
+Todas se ocupan de las amenazas cercanas como lo hace la policía (los cazas y
+el tanque no atacan a los que están pegados a ti).
+
+ARREGLOS
+- El juego informa dos veces cada toque en un contacto: antes eso hacía que la
+  operadora diera también el mensaje de "ocupado". Ahora cuenta como un solo
+  toque.
+- Los contactos se agregan de a uno por segundo para que no salgan repetidos
+  en la app Teléfono.
+- Si una unidad se queda trabada en el camino, la vuelve a enviar y, si hace
+  falta, la pone en una calle más cerca.
+
+REQUISITOS
+- Help Me! 1.1.0 de keiranross (enlace arriba). Si tienes otra versión, el
+  parche avisa y no toca nada.
+- VODKA + VISE (probado con VISE 0.9.5).
+- Python 3 para aplicar el parche (https://www.python.org/downloads/, marca
+  "Add Python to PATH"). No instala nada más.
+
+INSTALACIÓN
+1. Instala Help Me! 1.1.0 como dice su página: helpme.luau y la carpeta
+   helpme van en vodka-win64\scripts.
+2. Descomprime este parche dentro de vodka-win64\scripts (junto a helpme.luau).
+3. Ejecuta APLICAR_PARCHE.bat. Debe decir "[OK] HelpMe 1.2.1 aplicado".
+   Guarda una copia del original como helpme.luau.original.
+4. Inicia el juego. Si ya estaba abierto, VISE recarga el script solo.
+5. Abre Contactos en el teléfono: ahí están "SWAT 911", "Militares 911", etc.
+
+DESINSTALAR / VOLVER AL ORIGINAL
+- Borra helpme.luau y renombra helpme.luau.original a helpme.luau.
+
+AJUSTES
+- En helpme.luau, sección SETTINGS: "authority_contacts = false" quita los contactos
+  nuevos y deja el mod como el original.
+
+NOTAS
+- Es para un port NO oficial de GTA VI en PC: puede fallar. No incluye
+  archivos de Rockstar Games, del port ni del mod original.
+================================================================================
